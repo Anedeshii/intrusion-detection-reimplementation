@@ -1,0 +1,6 @@
+Model,Accuracy (fitur terpilih)
+AdaBoost,0.7435
+RandomForest,0.7514
+ExtraTrees,0.7548
+GradientBoosting,0.7562
+MLP,0.7342
